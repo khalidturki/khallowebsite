@@ -168,13 +168,11 @@ body{background:var(--paper);color:var(--black)}
 /* Preserve the supplied logo colors on both light and dark brand panels. */
 .brand img,.hero-brand-stamp img,.feature-logo,.portrait-brand-lockup img,.footer-brand img,.strip-brand{mix-blend-mode:normal}
 .brand{width:112px;height:70px}
-.feature-logo{padding:10px;background:var(--paper);box-shadow:0 12px 32px rgba(17,17,15,.12)}
 .portrait-brand-lockup img{object-fit:contain;object-position:center}
 .footer-brand img{display:block;width:116px;height:70px;object-fit:contain}
 @media(max-width:620px){
   .brand{width:100px;height:62px}
   .footer-brand img{width:108px;height:64px}
-  .feature-logo{padding:7px}
 }
 .strip-brand{opacity:1}
 .contact-strip>.eyebrow,.contact-strip>h2,.contact-strip>.button{position:relative;z-index:1}
